@@ -1,2 +1,2 @@
-A demo website for a marketing firm
+A demo website for a marketing firm.
 Live Demo: https://glinthive.vercel.app/
